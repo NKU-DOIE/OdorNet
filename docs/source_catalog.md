@@ -9,12 +9,16 @@ publication or initial source date; no later snapshot range is included here.
 | `OlfactionBase` | OlfactionBase | 2021-02-22 | 5,103 | 5,098 | 501 | `10.1021/acs.jcim.0c01288` | https://olfactionbase.com |
 | `TGSC` | The Good Scents Company | 1980 | 4,622 | 4,561 | 667 |  | https://www.thegoodscentscompany.com |
 | `SMILES_to_smell` | SMILES to Smell | 2021-02-22 | 4,006 | 4,006 | 572 | `10.1021/acs.jcim.0c01288` | https://figshare.com/articles/journal_contribution/SMILES_to_Smell_Decoding_the_Structure_Odor_Relationship_of_Chemical_Compounds_Using_the_Deep_Neural_Network_Approach/13584946 |
-| `Leffingwell` | Leffingwell Odor Database | undated | 3,522 | 3,522 | 113 |  | https://www.leffingwell.com/odordata.htm |
+| `Leffingwell` | Leffingwell Odor Database | undated | 3,522 | 3,522 | 113 | `10.5281/zenodo.4085098` | https://zenodo.org/records/4085098 |
 | `arctander` | Arctander's dataset | 1960 | 2,824 | 2,751 | 77 |  | https://catalog.hathitrust.org/Record/001519716 |
 | `IFRA` | International Fragrance Association | 2019 | 1,060 | 1,060 | 181 |  | https://ifrafragrance.org |
 | `aromadb` | AromaDB | 2018-08-13 | 869 | 869 | 127 | `10.3389/fpls.2018.01081` | https://aromadb.org |
 | `flavornet` | Flavornet | 1998 | 716 | 716 | 195 | `10.1016/S0167-4501(98)80029-0` | https://www.flavornet.org |
 | `flavordb` | FlavorDB | 2018-01-04 | 525 | 525 | 255 | `10.1093/nar/gkx957` | https://cosylab.iiitd.edu.in/flavordb |
+
+The Leffingwell DOI, missing from the v1.1.1 registry, identifies the
+*Leffingwell Odor Dataset* curated by Sanchez-Lengeling et al. and distributed
+through [Pyrfume](https://github.com/pyrfume/pyrfume-data/blob/main/leffingwell/manifest.toml).
 
 ## Consolidated Dataset
 
