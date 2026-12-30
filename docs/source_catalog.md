@@ -16,10 +16,6 @@ publication or initial source date; no later snapshot range is included here.
 | `flavornet` | Flavornet | 1998 | 716 | 716 | 195 | `10.1016/S0167-4501(98)80029-0` | https://www.flavornet.org |
 | `flavordb` | FlavorDB | 2018-01-04 | 525 | 525 | 255 | `10.1093/nar/gkx957` | https://cosylab.iiitd.edu.in/flavordb |
 
-The first Leffingwell DOI, missing from the v1.1.1 registry, identifies the
-*Leffingwell Odor Dataset* curated by Sanchez-Lengeling et al. and distributed
-through [Pyrfume](https://github.com/pyrfume/pyrfume-data/blob/main/leffingwell/manifest.toml).
-
 ## Consolidated Dataset
 
 The release contains 23,247 source-level records and 8,892 unique standardized
